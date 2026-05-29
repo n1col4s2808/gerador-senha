@@ -21,11 +21,11 @@ while True:
 
     senha_gerada = maiuscula + minuscula + numero + especial
 
-# desconta os 4 caracteres já adicionados acima
+
     if senha_int < 4:
         print('A senha precisa ter no mínimo 4 caracteres')
         continue
-
+# desconta os 4 caracteres já adicionados acima
     for i in range(senha_int - 4):
         senha_gerada += secrets.choice(caracteres)
 
